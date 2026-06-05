@@ -7,4 +7,6 @@ resource "routeros_interface_bridge" "this" {
   mtu            = each.value.mtu
   protocol_mode  = each.value.protocol_mode
   vlan_filtering = each.value.vlan_filtering
+  dhcp_snooping  = each.value.dhcp_snooping
+  igmp_snooping  = each.value.igmp_snooping
 }
