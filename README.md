@@ -1,5 +1,7 @@
 # <img src=".gitlab/opentofu.png" alt="opentofu" height="30"/> routeros-interfaces
 
+::include{file=.gitlab/badges.md}
+
 Moduł opentofu do zarządzania interfejsami routerów ROS.
 
 > [!WARNING]
