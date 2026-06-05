@@ -11,4 +11,6 @@ resource "routeros_interface_bridge_port" "this" {
   hw                = each.value.hw
   edge              = each.value.edge
   bpdu_guard        = each.value.bpdu_guard
+  trusted           = each.value.trusted
+  multicast_router  = each.value.multicast_router
 }
